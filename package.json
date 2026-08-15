@@ -1,0 +1,14 @@
+{
+  "name": "icpc-team-practice-platform",
+  "version": "1.0.0",
+  "description": "ICPC Team Practice Platform - Real-time collaborative coding for competitive programming teams",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "npm run dev:server & npm run dev:client",
+    "dev:server": "npm run dev --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "start:server": "npm start --prefix server",
+    "start:client": "npm run dev --prefix client"
+  },
+  "private": true
+}

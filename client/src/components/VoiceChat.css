@@ -1,0 +1,52 @@
+.voice-chat-container {
+  display: flex;
+  flex-direction: column;
+  padding: 16px;
+  background-color: var(--bg-secondary);
+  border-bottom: 1px solid var(--border);
+  gap: 12px;
+}
+
+.voice-chat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.voice-chat-header h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.voice-members {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.voice-member {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  padding: 4px 8px;
+  background-color: var(--bg-primary);
+  border-radius: var(--radius);
+}
+
+.text-sm {
+  font-size: 11px;
+}
+
+.voice-controls {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.w-full {
+  width: 100%;
+}

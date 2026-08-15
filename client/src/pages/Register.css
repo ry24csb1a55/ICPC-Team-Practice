@@ -1,0 +1,29 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 56px);
+  padding: 24px;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 400px;
+}
+
+.register-title {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.register-error {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.register-footer {
+  margin-top: 24px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--text-secondary);
+}
