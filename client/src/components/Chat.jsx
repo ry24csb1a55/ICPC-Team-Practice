@@ -60,16 +60,6 @@ export default function Chat({ socket, roomId, userId, username }) {
     const txt = input.trim();
     if (!txt || !socket) return;
     
-    const msg = {
-      id: Date.now().toString(),
-      userId,
-      username,
-      text: txt,
-      timestamp: new Date().toISOString()
-    };
-    
-    // Optimistic update
-    setMessages(prev => [...prev, msg]);
     socket.emit('chat-message', { roomId, message: txt });
     
     setInput('');
@@ -98,7 +88,7 @@ export default function Chat({ socket, roomId, userId, username }) {
             <div key={msg.id || idx} className={`chat-message ${isOwn ? 'own' : 'other'}`}>
               {!isOwn && <span className="chat-username">{msg.username}</span>}
               <div className="chat-bubble">
-                <span className="chat-text">{msg.text}</span>
+                <span className="chat-text">{msg.message || msg.text}</span>
                 <span className="chat-time">{formatTime(msg.timestamp)}</span>
               </div>
             </div>
